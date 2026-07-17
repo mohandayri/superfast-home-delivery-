@@ -4,125 +4,241 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SuperFast Home Delivery</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;}
-body{font-family:Arial,sans-serif;background:#f5f5f5;color:#333;}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#222;
+}
+
 header{
-background:#1db954;
-color:white;
-padding:20px;
-text-align:center;
+background:#0ba84a;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
 }
-header h1{font-size:32px;}
-header p{margin-top:8px;}
-.hero{
-background:#fff;
-padding:30px 20px;
-text-align:center;
-}
-.hero h2{
-color:#1db954;
+
+.logo{
 font-size:28px;
-margin-bottom:10px;
+font-weight:bold;
+color:#fff;
 }
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:18px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#0ba84a,#ffd54f);
+padding:70px 20px;
+text-align:center;
+color:#fff;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
 .hero p{
-font-size:18px;
-margin-bottom:20px;
+font-size:20px;
+margin-bottom:25px;
 }
+
 .btn{
 display:inline-block;
-padding:12px 20px;
+padding:14px 24px;
 margin:8px;
-border-radius:8px;
+border-radius:10px;
 text-decoration:none;
 font-weight:bold;
-color:white;
 }
-.call{background:#007bff;}
-.whatsapp{background:#25D366;}
+
+.call{
+background:#ff9800;
+color:#fff;
+}
+
+.whatsapp{
+background:#25D366;
+color:#fff;
+}
 
 .services{
-padding:30px 20px;
+padding:50px 20px;
 }
+
 .services h2{
 text-align:center;
-margin-bottom:20px;
+margin-bottom:25px;
+color:#0ba84a;
 }
+
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
-gap:15px;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:18px;
 }
+
 .card{
-background:white;
+background:#fff;
 padding:20px;
-border-radius:10px;
-box-shadow:0 2px 8px rgba(0,0,0,.1);
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
 text-align:center;
 font-size:18px;
+transition:.3s;
 }
 
-.delivery{
-background:#1db954;
-color:white;
-text-align:center;
-padding:25px;
-margin-top:30px;
-}
-
-footer{
-background:#222;
-color:white;
-text-align:center;
-padding:20px;
-margin-top:30px;
+.card:hover{
+transform:translateY(-5px);
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>🚚 SuperFast Home Delivery</h1>
-<p>Rewa, Madhya Pradesh</p>
+<div class="logo">🚚 SuperFast Home Delivery</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
 </header>
 
 <section class="hero">
-<h2>अब घर बैठे हर सामान मंगाइए</h2>
-<p>₹20 में तेज़ Home Delivery</p>
 
-<a class="btn call" href="tel:9685858868">📞 Call Now</a>
+<h1>Rewa's Fastest Home Delivery</h1>
 
-<a class="btn whatsapp" href="https://wa.me/919685858868">💬 WhatsApp Order</a>
+<p>Groceries • Dairy • Medical • Vegetables • Fruits • Fast Food</p>
+
+<a href="tel:9685858868" class="btn call">📞 Call Now</a>
+
+<a href="https://wa.me/919685858868" class="btn whatsapp">
+💬 WhatsApp Order
+</a>
 
 </section>
 
 <section class="services">
-<h2>🛒 हमारी सेवाएँ</h2>
+
+<h2>🛒 Our Services</h2>
 
 <div class="grid">
 
-<div class="card">🛍️ किराना</div>
-<div class="card">🥛 डेयरी प्रोडक्ट</div>
-<div class="card">💊 मेडिकल</div>
-<div class="card">🥦 सब्ज़ियाँ</div>
-<div class="card">🍎 फल</div>
-<div class="card">🍔 फास्ट फूड</div>
-<div class="card">🥤 कोल्ड ड्रिंक्स</div>
-<div class="card">📦 पार्सल</div>
+<div class="card">🛍️ Grocery</div>
+
+<div class="card">🥛 Dairy Products</div>
+
+<div class="card">💊 Medical</div>
+
+<div class="card">🥬 Vegetables</div>
+
+<div class="card">🍎 Fruits</div>
+
+<div class="card">🍔 Fast Food</div>
+
+<div class="card">🥤 Cold Drinks</div>
+
+<div class="card">📦 Parcel Delivery</div>
 
 </div>
+
+</section><section style="background:#0ba84a;color:#fff;padding:50px 20px;text-align:center;">
+    <h2>🚚 Delivery Charge</h2>
+    <h1 style="font-size:50px;">₹20 Only</h1>
+    <p>Fast • Safe • Trusted Delivery in Rewa</p>
+</section>
+
+<section style="padding:50px 20px;background:#fff;text-align:center;">
+    <h2 style="color:#0ba84a;">📍 Share Your Location</h2>
+    <p>Click below to send your location on WhatsApp.</p><br>
+
+    <button onclick="shareLocation()"
+    style="background:#25D366;color:#fff;padding:15px 25px;
+    border:none;border-radius:10px;font-size:18px;cursor:pointer;">
+    📍 Share My Location
+    </button>
+</section>
+
+<section style="padding:50px 20px;background:#f5f5f5;text-align:center;">
+<h2 style="color:#0ba84a;">⭐ Customer Reviews</h2><br>
+
+<p>⭐⭐⭐⭐⭐<br>Very Fast Delivery.</p><br>
+
+<p>⭐⭐⭐⭐⭐<br>Fresh Products & Good Service.</p><br>
+
+<p>⭐⭐⭐⭐⭐<br>Best Home Delivery in Rewa.</p>
 
 </section>
 
-<div class="delivery">
-<h2>🚚 सिर्फ ₹20 Delivery Charge</h2>
-<p>Fast • Safe • Trusted</p>
-</div>
+<section style="padding:50px 20px;background:white;text-align:center;">
 
-<footer>
-<h3>📞 9685858868</h3>
-<p>SuperFast Home Delivery © 2026</p>
+<h2 style="color:#0ba84a;">💳 Scan & Pay</h2>
+
+<p>Pay using PhonePe / Google Pay / UPI</p>
+
+<p style="margin-top:20px;">
+(अपना QR Code यहाँ बाद में जोड़ सकते हैं)
+</p>
+
+</section>
+
+<footer style="background:#222;color:#fff;text-align:center;padding:30px;">
+
+<h2>🚚 SuperFast Home Delivery</h2>
+
+<p>📍 Rewa, Madhya Pradesh</p>
+
+<p>📞 9685858868</p>
+
+<p>© 2026 All Rights Reserved</p>
+
 </footer>
+
+<script>
+
+function shareLocation(){
+
+if(navigator.geolocation){
+
+navigator.geolocation.getCurrentPosition(function(position){
+
+var lat=position.coords.latitude;
+
+var lng=position.coords.longitude;
+
+var msg="Hello SuperFast Home Delivery%0A%0AMy Location:%0Ahttps://maps.google.com/?q="+lat+","+lng;
+
+window.open("https://wa.me/919685858868?text="+msg,"_blank");
+
+});
+
+}else{
+
+alert("Location Not Supported");
+
+}
+
+}
+
+</script>
 
 </body>
 </html>
