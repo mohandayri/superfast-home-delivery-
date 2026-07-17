@@ -1,29 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SuperFast Home Delivery</title>
 <style>
-body{
-font-family:Arial,sans-serif;
-background:#f4f4f4;
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;background:#f5f5f5;color:#333;}
+header{
+background:#1db954;
+color:white;
+padding:20px;
 text-align:center;
-padding:40px;
 }
-h1{color:#28a745;}
-p{font-size:18px;}
+header h1{font-size:32px;}
+header p{margin-top:8px;}
+.hero{
+background:#fff;
+padding:30px 20px;
+text-align:center;
+}
+.hero h2{
+color:#1db954;
+font-size:28px;
+margin-bottom:10px;
+}
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+.btn{
+display:inline-block;
+padding:12px 20px;
+margin:8px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+color:white;
+}
+.call{background:#007bff;}
+.whatsapp{background:#25D366;}
+
+.services{
+padding:30px 20px;
+}
+.services h2{
+text-align:center;
+margin-bottom:20px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+text-align:center;
+font-size:18px;
+}
+
+.delivery{
+background:#1db954;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:30px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
 </style>
 </head>
 <body>
 
+<header>
 <h1>🚚 SuperFast Home Delivery</h1>
+<p>Rewa, Madhya Pradesh</p>
+</header>
 
-<p>Milk, Bread, Grocery, Fruits, Vegetables, Paneer, Cold Drinks and Daily Essentials delivered to your doorstep.</p>
+<section class="hero">
+<h2>अब घर बैठे हर सामान मंगाइए</h2>
+<p>₹20 में तेज़ Home Delivery</p>
 
-<h2>📞 Contact</h2>
-<p>Phone: +91 XXXXXXXXXX</p>
+<a class="btn call" href="tel:9685858868">📞 Call Now</a>
 
-<h2>📍 Service</h2>
-<p>Fast Home Delivery in your area.</p>
+<a class="btn whatsapp" href="https://wa.me/919685858868">💬 WhatsApp Order</a>
+
+</section>
+
+<section class="services">
+<h2>🛒 हमारी सेवाएँ</h2>
+
+<div class="grid">
+
+<div class="card">🛍️ किराना</div>
+<div class="card">🥛 डेयरी प्रोडक्ट</div>
+<div class="card">💊 मेडिकल</div>
+<div class="card">🥦 सब्ज़ियाँ</div>
+<div class="card">🍎 फल</div>
+<div class="card">🍔 फास्ट फूड</div>
+<div class="card">🥤 कोल्ड ड्रिंक्स</div>
+<div class="card">📦 पार्सल</div>
+
+</div>
+
+</section>
+
+<div class="delivery">
+<h2>🚚 सिर्फ ₹20 Delivery Charge</h2>
+<p>Fast • Safe • Trusted</p>
+</div>
+
+<footer>
+<h3>📞 9685858868</h3>
+<p>SuperFast Home Delivery © 2026</p>
+</footer>
 
 </body>
 </html>
